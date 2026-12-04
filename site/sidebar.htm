@@ -1,0 +1,84 @@
+<html>
+<head>
+<title>Sidebar</title>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<script language="JavaScript">
+<!--
+function MM_swapImgRestore() { //v3.0
+  var i,x,a=document.MM_sr; for(i=0;a&&i<a.length&&(x=a[i])&&x.oSrc;i++) x.src=x.oSrc;
+}
+
+function MM_preloadImages() { //v3.0
+  var d=document; if(d.images){ if(!d.MM_p) d.MM_p=new Array();
+    var i,j=d.MM_p.length,a=MM_preloadImages.arguments; for(i=0; i<a.length; i++)
+    if (a[i].indexOf("#")!=0){ d.MM_p[j]=new Image; d.MM_p[j++].src=a[i];}}
+}
+
+function MM_swapImage() { //v3.0
+  var i,j=0,x,a=MM_swapImage.arguments; document.MM_sr=new Array; for(i=0;i<(a.length-2);i+=3)
+   if ((x=MM_findObj(a[i]))!=null){document.MM_sr[j++]=x; if(!x.oSrc) x.oSrc=x.src; x.src=a[i+2];}
+}
+
+function Favorites_Fever(myURL,myDescription){
+	if (myURL !== "location.href") {myURL = "'"+myURL+"'";}
+	myString="window.external.AddFavorite("+myURL+",'"+myDescription+"')";
+	eval(myString);
+	}
+
+function MM_findObj(n, d) { //v4.01
+  var p,i,x;  if(!d) d=document; if((p=n.indexOf("?"))>0&&parent.frames.length) {
+    d=parent.frames[n.substring(p+1)].document; n=n.substring(0,p);}
+  if(!(x=d[n])&&d.all) x=d.all[n]; for (i=0;!x&&i<d.forms.length;i++) x=d.forms[i][n];
+  for(i=0;!x&&d.layers&&i<d.layers.length;i++) x=MM_findObj(n,d.layers[i].document);
+  if(!x && d.getElementById) x=d.getElementById(n); return x;
+}
+//-->
+</script>
+</head>
+
+<body bgcolor="#3366CC" background="design/sbar.png" onLoad="MM_preloadImages('design/Buttons/homedown.png','design/Buttons/reportsdown.png','design/Buttons/toonsdown.png','design/Buttons/paperdown.png','design/Buttons/infodown.png','design/Buttons/donatedown.png','design/Buttons/tshirtsdown.png')">
+<table width="100%" border="0" cellspacing="0" cellpadding="0" height="100%" align="center">
+  <tr> 
+    <td height="35"> 
+      <div align="center"><img src="design/banana3.png" width="140" height="35"></div>    </td>
+  </tr>
+  <tr> 
+    <td height="30"> 
+      <div align="center"><a href="main.htm" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('home','','design/Buttons/homedown.png',1)" target="Main" onFocus="if(this.blur)this.blur()"><img name="home" border="0" src="design/Buttons/homeup.png" width="125" height="30"></a></div>    </td>
+  </tr>
+  <tr> 
+    <td height="30"> 
+      <div align="center"><a href="reports2.htm" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('reports','','design/Buttons/reportsdown.png',1)" target="Main" onFocus="if(this.blur)this.blur()"><img name="reports" border="0" src="design/Buttons/reportsup.png" width="125" height="30"></a></div>    </td>
+  </tr>
+  <tr> 
+    <td height="30"> 
+      <div align="center"><a href="toons2.htm" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('cartoons','','design/Buttons/toonsdown.png',1)" target="Main" onFocus="if(this.blur)this.blur()"><img name="cartoons" border="0" src="design/Buttons/toonsup.png" width="125" height="30"></a></div>    </td>
+  </tr>
+  <tr> 
+    <td height="30"> 
+      <div align="center"><a href="paper.htm" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('paper','','design/Buttons/paperdown.png',1)" target="Main" onFocus="if(this.blur)this.blur()"><img name="paper" border="0" src="design/Buttons/paperup.png" width="125" height="30"></a></div>    </td>
+  </tr>
+  <tr> 
+    <td height="30"> 
+      <div align="center"><a href="info.htm" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('info','','design/Buttons/infodown.png',1)" target="Main" onFocus="if(this.blur)this.blur()"><img name="info" border="0" src="design/Buttons/infoup.png" width="125" height="30"></a></div>    </td>
+  </tr>
+  <tr> 
+    <td height="30"> 
+      <div align="center"><a href="donations.htm" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('info1','','design/Buttons/donatedown.png',1)" target="Main" onFocus="if(this.blur)this.blur()"><img src="design/Buttons/donateup.png" name="info1" width="125" height="30" border="0" id="info1"></a></div>    </td>
+  </tr>
+    <tr> 
+    <td height="30"> 
+      <div align="center"><a href="http://htfc-world.spreadshirt.co.uk/" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('tshirts','','design/Buttons/tshirtsdown.png',1)" target="_blank" onFocus="if(this.blur)this.blur()"><img name="tshirts" border="0" src="design/Buttons/tshirtsup.png" width="125" height="30"></a></div>    </td>
+  </tr>
+  <tr> 
+    <td height="30">&nbsp;</td>
+  </tr>
+  <tr valign="bottom"> 
+    <td> 
+      <div align="center"> 
+        <p><img src="wormavatar.png" width="60" height="100"></p>
+      </div>    </td>
+  </tr>
+</table>
+</body>
+</html>

@@ -1,0 +1,685 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+    <channel>
+        <title>HTFC-World</title>
+        <description>HTFC-World: Huddersfield Town cartoon match reports</description>
+        <link>http://www.htfc-world.com/</link>
+        <language>en-gb</language>
+        <lastBuildDate>Mon, 19 Feb 2018 10:59:51 +0000</lastBuildDate>
+        <pubDate>Mon, 19 Feb 2018 10:59:15 +0000</pubDate>
+        <generator>FeedForAll v2.0 (2.0.2.9) http://www.feedforall.com</generator>
+        <image>
+            <url>http://www.htfc-world.com/design/Titles/rss.gif</url>
+            <title>HTFC-World</title>
+            <link>http://www.htfc-world.com/</link>
+            <width>144</width>
+            <height>85</height>
+        </image>
+        <item>
+            <title>Huddersfield Town vs Bournemouth Cartoon Report</title>
+            <description>Cartoon match report of Huddersfield&apos;s 4-1 Premier League victory against Bournemouth</description>
+            <link>http://www.htfc-world.com/reports/Everton/everton021217.htm</link>
+            <guid isPermaLink="false">BD3482DB-D9B6-4C09-A9F8-A7BCFD05DDBE</guid>
+            <pubDate>Mon, 19 Feb 2018 10:59:15 +0000</pubDate>
+        </item>
+        <item>
+            <title>Huddersfield Town vs Everton Cartoon Report</title>
+            <description>Cartoon match report of Huddersfield&apos;s 2-0 Premier League defeat against Everton</description>
+            <link>http://www.htfc-world.com/reports/Everton/everton021217.htm</link>
+            <guid isPermaLink="false">F26C746B-7773-4784-B8FE-53481E10CC82</guid>
+            <pubDate>Fri, 8 Dec 2017 15:39:40 +0000</pubDate>
+        </item>
+        <item>
+            <title>Huddersfield Town vs Manchester United Cartoon Report</title>
+            <description>Cartoon match report of Huddersfield&apos;s 2-1 Premier League win against Manchester United</description>
+            <link>http://www.htfc-world.com/reports/Everton/everton021217.htm</link>
+            <guid isPermaLink="false">54E4193C-8D3E-435D-B83D-3338862B7CDB</guid>
+            <pubDate>Tue, 31 Oct 2017 15:40:39 +0000</pubDate>
+        </item>
+        <item>
+            <title>Huddersfield Town vs West Ham United Cartoon Report</title>
+            <description>Cartoon match report of Huddersfield&apos;s 2-0 Premier League defeat against West Ham United</description>
+            <link>http://www.htfc-world.com/reports/WestHam/westham110917.htm</link>
+            <guid isPermaLink="false">F7F4DDA4-36CC-4401-9AE6-FF22EE8BBCC5</guid>
+            <pubDate>Tue, 19 Sep 2017 09:15:12 +0100</pubDate>
+        </item>
+        <item>
+            <title>Huddersfield Town vs Newcastle United Cartoon Report</title>
+            <description>Cartoon match report of Huddersfield&apos;s 1-0 Premier League victory over Newcastle United</description>
+            <link>http://www.htfc-world.com/reports/Newcastle3/newcastle200817.htm</link>
+            <guid isPermaLink="false">ADEC2F70-365E-418A-A155-F64396677FB0</guid>
+            <pubDate>Thu, 24 Aug 2017 14:48:42 +0100</pubDate>
+        </item>
+        <item>
+            <title>Huddersfield Town vs Crystal Palace Cartoon Report</title>
+            <description>Cartoon match report of Huddersfield&apos;s 3-0 Premier League victory over Crystal Palace</description>
+            <link>http://www.htfc-world.com/reports/Palace2/crystalpalace120817.htm</link>
+            <guid isPermaLink="false">CF2DFC31-026D-4D4D-951A-BB5285CDA47E</guid>
+            <pubDate>Fri, 18 Aug 2017 11:16:09 +0100</pubDate>
+        </item>
+        <item>
+            <title>Huddersfield Town vs Bury Cartoon Report</title>
+            <description>Cartoon match report of Huddersfield&apos;s 3-1 friendly victory over Bury</description>
+            <link>http://www.htfc-world.com/reports/Bury2/bury160717.htm</link>
+            <guid isPermaLink="false">CFDC1737-572D-42AE-AB73-96B760C4E7F5</guid>
+            <pubDate>Fri, 21 Jul 2017 15:14:45 +0100</pubDate>
+        </item>
+        <item>
+            <title>Huddersfield Town vs Reading Tinpot Play-Off Final Cartoon Report</title>
+            <description>Cartoon match report of Huddersfield&apos;s Tinpot play-off final game vs Reading</description>
+            <link>http://www.htfc-world.com/reports/Reading2/reading290517.htm</link>
+            <guid isPermaLink="false">ED82642F-9E57-4506-B035-6D52D301AEBB</guid>
+            <pubDate>Thu, 15 Jun 2017 15:15:35 +0100</pubDate>
+        </item>
+        <item>
+            <title>Huddersfield Town vs Port Vale Cartoon Report</title>
+            <description>Cartoon match report of Huddersfield&apos;s 4-0 F.A. Cup victory over Port Vale.</description>
+            <link>http://www.htfc-world.com/reports/PortVale4/portvale070117.htm</link>
+            <guid isPermaLink="false">18BF1AD1-CAA1-488A-B72E-225CA57B3E5F</guid>
+            <pubDate>Fri, 13 Jan 2017 12:31:29 +0000</pubDate>
+        </item>
+        <item>
+            <title>Huddersfield Town vs Derby County Cartoon Report</title>
+            <description>Cartoon match report of Huddersfield&apos;s 1-0 Championship victory over Derby County.</description>
+            <link>http://www.htfc-world.com/reports/Derby2/derby221016.htm</link>
+            <guid isPermaLink="false">CD189C1F-C2DB-4127-9E1B-B10BD617B513</guid>
+            <pubDate>Fri, 28 Oct 2016 10:00:07 +0100</pubDate>
+        </item>
+        <item>
+            <title>Huddersfield Town vs Wolverhampton Wanderers Cartoon Report</title>
+            <description>Cartoon match report of Huddersfield&apos;s 1-0 Championship victory over Wolverhampton Wanderers.</description>
+            <link>http://www.htfc-world.com/reports/Wolves5/wolves270816.htm</link>
+            <guid isPermaLink="false">ED9E8600-EE4C-4173-90C2-9CCFB504DF77</guid>
+            <pubDate>Mon, 5 Sep 2016 11:38:25 +0100</pubDate>
+        </item>
+        <item>
+            <title>Huddersfield Town vs Newcastle United Cartoon Report</title>
+            <description>Cartoon match report of Huddersfield&apos;s 2-1 Championship victory over Newcastle United.</description>
+            <link>http://www.htfc-world.com/reports/Newcastle2/newcastle130816.htm</link>
+            <guid isPermaLink="false">CE0F241E-2390-429E-976B-904587D057C8</guid>
+            <pubDate>Thu, 18 Aug 2016 09:05:26 +0100</pubDate>
+        </item>
+        <item>
+            <title>Huddersfield Town vs Brentford Cartoon Report</title>
+            <description>Cartoon match report of Huddersfield&apos;s 2-1 Championship victory over Brentford.</description>
+            <link>http://www.htfc-world.com/reports/Brentford6/brentford060816.htm</link>
+            <guid isPermaLink="false">2F87D335-9C43-4BDE-84EE-A43DB3C2D912</guid>
+            <pubDate>Thu, 11 Aug 2016 09:30:36 +0100</pubDate>
+        </item>
+        <item>
+            <title>Huddersfield Town vs Liverpool FC Shankly Trophy Cartoon Report</title>
+            <description>Cartoon match report of Huddersfield&apos;s 2-0 friendly defeat against Liverpool for the Shankly Trophy.</description>
+            <link>http://www.htfc-world.com/reports/Liverpool2/liverpool200716.htm</link>
+            <guid isPermaLink="false">FE9792F2-569F-42CD-9F5F-CA857520671D</guid>
+            <pubDate>Mon, 25 Jul 2016 09:12:34 +0100</pubDate>
+        </item>
+        <item>
+            <title>Guiseley vs Huddersfield Town Cartoon Report</title>
+            <description>Cartoon match report of Huddersfield&apos;s 1-0 friendly win against Guiseley.</description>
+            <link>http://www.htfc-world.com/reports/Guiseley2/guiseley060716.htm</link>
+            <guid isPermaLink="false">02F71C5F-5166-497D-9104-AAEFB549614C</guid>
+            <pubDate>Fri, 8 Jul 2016 09:11:34 +0100</pubDate>
+        </item>
+        <item>
+            <title>Huddersfield Town vs Brentford Cartoon Report</title>
+            <description>Cartoon match report of Huddersfield&apos;s 1-5 Championship defeat against Brentford.</description>
+            <link>http://www.htfc-world.com/reports/Brentford5/brentford070516ios.html</link>
+            <guid isPermaLink="false">3A57DD7B-15FF-42A2-80C0-3D10050EF7C0</guid>
+            <pubDate>Tue, 17 May 2016 09:06:43 +0100</pubDate>
+        </item>
+        <item>
+            <title>Huddersfield Town Alternative Awards Video 2015/16</title>
+            <description>Alternative Awards video as shown at the official end of season awards event by Huddersfield Town AFC. Created by HTFC-World.</description>
+            <link>http://www.htfc-world.com/Cartoons/general/awards201516/awards201516.htm</link>
+            <guid isPermaLink="false">7FA9B867-2D9A-4F79-93F9-58BC47B38C83</guid>
+            <pubDate>Wed, 4 May 2016 11:31:25 +0100</pubDate>
+        </item>
+        <item>
+            <title>Huddersfield Town vs Wolverhampton Wanderers Cartoon Report</title>
+            <description>Cartoon match report of Huddersfield&apos;s 1-0 Championship win against Wolves.</description>
+            <link>http://htfc-world.com/reports/Wolves4/wolves200216ios.html</link>
+            <guid isPermaLink="false">1EE56F36-3339-4DAD-9CC5-4F5178DB5679</guid>
+            <pubDate>Fri, 26 Feb 2016 10:12:34 +0000</pubDate>
+        </item>
+        <item>
+            <title>Huddersfield Town vs Reading Cartoon Report</title>
+            <description>Cartoon match report of Huddersfield&apos;s 2-2 draw with Reading in the FA Cup 3rd round.</description>
+            <link>http://www.htfc-world.com/reports/Reading/reading090116ios.html</link>
+            <guid isPermaLink="false">837B57AE-D668-4616-AE05-E8B297BEC0B9</guid>
+            <pubDate>Fri, 15 Jan 2016 09:39:53 +0000</pubDate>
+        </item>
+        <item>
+            <title>Huddersfield Town vs Rochdale pixel art match report</title>
+            <description>Cartoon/pixel art match report of Huddersfield&apos;s 4-3 friendly defeat against Rochdale.</description>
+            <link>http://www.htfc-world.com/reports/Rochdale2/rochdale250716ios.html</link>
+            <guid isPermaLink="false">2ACB05A7-FD6A-48C0-A132-0626614E3550</guid>
+            <pubDate>Fri, 31 Jul 2015 09:39:31 +0100</pubDate>
+        </item>
+        <item>
+            <title>Huddersfield Town vs Leeds United pixel art match report</title>
+            <description>Cartoon/pixel art match report of Huddersfield&apos;s 2-1 Championship defeat against Leeds United</description>
+            <link>http://www.htfc-world.com/reports/Fulham3/fulham081114ios.html</link>
+            <guid isPermaLink="false">4F509277-3047-4DE9-A249-BA59A5D76794</guid>
+            <pubDate>Thu, 5 Feb 2015 22:43:53 +0000</pubDate>
+        </item>
+        <item>
+            <title>Huddersfield Town vs Fulham Cartoon Report</title>
+            <description>Cartoon match report of Huddersfield&apos;s 3-1 Championship defeat against Fulham</description>
+            <link>http://www.htfc-world.com/reports/Fulham3/fulham081114ios.html</link>
+            <guid isPermaLink="false">3B47AB1F-429B-4D10-9FA0-C7BC97194806</guid>
+            <pubDate>Thu, 13 Nov 2014 20:47:16 +0000</pubDate>
+        </item>
+        <item>
+            <title>Huddersfield Town vs Charlton Athletic Cartoon Gallery</title>
+            <description>Cartoon gallery of Huddersfield Town&apos;s 1-1 draw with Charlton Athletic</description>
+            <link>http://www.htfc-world.com/reports/Charlton3/charlton230414.htm</link>
+            <guid isPermaLink="false">E81AF8C3-EDEC-430A-AE32-8ABD8E11F0CC</guid>
+            <pubDate>Wed, 27 Aug 2014 15:51:09 +0100</pubDate>
+        </item>
+        <item>
+            <title>Huddersfield Town vs AFC Bournemouth Cartoon Report</title>
+            <description>Cartoon match report of Huddersfield&apos;s opening day 4-0 Championship defeat against AFC Bournemouth</description>
+            <link>http://www.htfc-world.com/reports/Bournemouth5/bournemouth090814ios.html</link>
+            <guid isPermaLink="false">1D7CDD59-0C53-4284-8912-14F6E9B538BD</guid>
+            <pubDate>Thu, 14 Aug 2014 15:26:00 +0100</pubDate>
+        </item>
+        <item>
+            <title>HTFC-World Cartoon Squad Photo 2014/15</title>
+            <description>Cartoon picture of Huddersfield Town&apos;s 2014/15 squad - to be featured in HTFC-World reports this season.</description>
+            <link>http://www.htfc-world.com/desktop/squad1415.jpg</link>
+            <guid isPermaLink="false">0BDD3245-54D9-4628-8C07-6DCB0BDDA7AB</guid>
+            <pubDate>Tue, 5 Aug 2014 10:46:24 +0100</pubDate>
+        </item>
+        <item>
+            <title>Huddersfield Town Alternative Awards Cartoon</title>
+            <description>Alternative Awards video as shown at the official end of season awards event by Huddersfield Town AFC. Created by HTFC-World.</description>
+            <link>http://www.htfc-world.com/Cartoons/general/awards201314/awards201314.htm</link>
+            <guid isPermaLink="false">81F2964D-DDD4-4567-A56A-499A6518593D</guid>
+            <pubDate>Tue, 6 May 2014 09:13:17 +0100</pubDate>
+        </item>
+        <item>
+            <title>Huddersfield Town vs Derby County Cartoon Report</title>
+            <description>Cartoon match report of Huddersfield&apos;s 3-1 Championship defeat against Derby County</description>
+            <link>http://www.htfc-world.com/reports/Derby/derby120414ios.html</link>
+            <guid isPermaLink="false">24794B10-D6C1-4B72-8B2D-A8A270D508E8</guid>
+            <pubDate>Wed, 16 Apr 2014 21:57:23 +0100</pubDate>
+        </item>
+        <item>
+            <title>Huddersfield Town vs Grimsby Town Cartoon Report</title>
+            <description>Cartoon match report of Huddersfield&apos;s 3-2 F.A. Cup victory against Grimsby Town</description>
+            <link>http://www.htfc-world.com/reports/Grimsby4/grimsby040114ios.html</link>
+            <guid isPermaLink="false">C9699F66-990D-4806-B264-C6FAABCAD8BF</guid>
+            <pubDate>Thu, 9 Jan 2014 21:22:04 +0000</pubDate>
+        </item>
+        <item>
+            <title>Huddersfield Town vs Leeds United Cartoon Report</title>
+            <description>Cartoon match report of Huddersfield&apos;s 3-2 victory against Leeds United</description>
+            <link>http://www.htfc-world.com/reports/Leeds6/leeds261013ios.html</link>
+            <guid isPermaLink="false">430E9C4D-F81F-427F-81CB-2A9CB62CF8BA</guid>
+            <pubDate>Thu, 31 Oct 2013 15:54:48 +0000</pubDate>
+        </item>
+        <item>
+            <title>Huddersfield Town vs AFC Bournemouth Cartoon Report</title>
+            <description>Cartoon match report of Huddersfield&apos;s 5-1 victory against AFC Bournemouth</description>
+            <link>http://www.htfc-world.com/reports/Bournemouth4/bournemouth240813ios.html</link>
+            <guid isPermaLink="false">EB3EAD19-EED3-4863-AF25-5603074DCC18</guid>
+            <pubDate>Fri, 30 Aug 2013 13:05:57 +0100</pubDate>
+        </item>
+        <item>
+            <title>Huddersfield Town vs Bradford City Cartoon Report</title>
+            <description>Cartoon match report of Huddersfield&apos;s 2-1 victory against Bradford City</description>
+            <link>http://www.htfc-world.com/reports/Bradford7/bradford060813ios.html</link>
+            <guid isPermaLink="false">DDF751EC-1AA8-4F19-9559-6489FE2C9CA3</guid>
+            <pubDate>Fri, 9 Aug 2013 17:49:17 +0100</pubDate>
+        </item>
+        <item>
+            <title>Huddersfield Town vs Barnsley Cartoon Report</title>
+            <description>Cartoon match report of Huddersfield&apos;s 2-2 draw with Barnsley</description>
+            <link>http://www.htfc-world.com/reports/Barnsley4/barnsley040513ios.html</link>
+            <guid isPermaLink="false">31633A0F-9685-49E2-BCF8-7812DC40DA74</guid>
+            <pubDate>Tue, 14 May 2013 12:40:20 +0100</pubDate>
+        </item>
+        <item>
+            <title>Huddersfield Town vs Peterborough United Cartoon Report</title>
+            <description>Cartoon match report of Huddersfield&apos;s 2-2 draw with Peterborough United</description>
+            <link>http://www.htfc-world.com/reports/Peterborough/peterborough060413ios.html</link>
+            <guid isPermaLink="false">D797F842-EA60-4A4B-A9CD-EF47C476F117</guid>
+            <pubDate>Thu, 11 Apr 2013 10:50:24 +0100</pubDate>
+        </item>
+        <item>
+            <title>Huddersfield Town vs Middlesbrough Cartoon Gallery</title>
+            <description>Cartoon gallery of Huddersfield Town&apos;s 2-1 victory against Middlesbrough</description>
+            <link>http://www.htfc-world.com/reports/Middlesbrough/middlesbrough050313.htm</link>
+            <guid isPermaLink="false">7AD36D0F-6686-4669-9536-8D04B9875DC7</guid>
+            <pubDate>Fri, 8 Mar 2013 13:38:27 +0000</pubDate>
+        </item>
+        <item>
+            <title>Huddersfield Town vs Ipswich Town Cartoon Report</title>
+            <description>Cartoon match report of Huddersfield&apos;s 0-0 draw with Ipswich Town</description>
+            <link>http://www.htfc-world.com/reports/Ipswich2/ipswich230213ios.html</link>
+            <guid isPermaLink="false">9F8BAC76-6E5C-4D0E-9F1B-7D58E2F31EE7</guid>
+            <pubDate>Thu, 28 Feb 2013 16:04:13 +0000</pubDate>
+        </item>
+        <item>
+            <title>Huddersfield Town vs Cardiff City Cartoon Report</title>
+            <description>Cartoon match report of Huddersfield&apos;s 0-0 draw with Cardiff City</description>
+            <link>http://www.htfc-world.com/reports/Cardiff3/cardiff090213ios.html</link>
+            <guid isPermaLink="false">89A7D96D-CFC0-4B34-87AA-FF3B5DCDA547</guid>
+            <pubDate>Thu, 14 Feb 2013 14:57:36 +0000</pubDate>
+        </item>
+        <item>
+            <title>Huddersfield Town vs Leicester City Cartoon Report</title>
+            <description>Cartoon match report of Huddersfield&apos;s 1-1 draw with Leicester City</description>
+            <link>http://www.htfc-world.com/reports/Leicester2/leicester260113ios.html</link>
+            <guid isPermaLink="false">9F1497D6-25AB-47D4-8AFC-31E4ACCC950C</guid>
+            <pubDate>Fri, 1 Feb 2013 19:25:00 +0000</pubDate>
+        </item>
+        <item>
+            <title>Huddersfield Town vs Sheffield Wednesday Cartoon Report</title>
+            <description>Cartoon match report of Huddersfield&apos;s 0-0 draw with Sheffield Wednesday</description>
+            <link>http://www.htfc-world.com/reports/xmas2012pt2/xmasroundup2012part2ios.html</link>
+            <guid isPermaLink="false">6D94CB6B-58FC-4F3D-AD35-4EB97587CBFD</guid>
+            <pubDate>Fri, 11 Jan 2013 13:50:38 +0000</pubDate>
+        </item>
+        <item>
+            <title>Huddersfield Town vs Blackpool Cartoon Report</title>
+            <description>Cartoon match report of Huddersfield&apos;s 1-1 Boxing Day draw with Blackpool</description>
+            <link>http://www.htfc-world.com/reports/xmas2012/xmasroundup2012part1ios.html</link>
+            <guid isPermaLink="false">7B079D16-61EF-4156-A8CF-3CF78A3B214C</guid>
+            <pubDate>Fri, 4 Jan 2013 13:16:12 +0000</pubDate>
+        </item>
+        <item>
+            <title>Huddersfield Town vs Leeds United Cartoon Report</title>
+            <description>Cartoon match report of Huddersfield&apos;s 2-4 defeat to Leeds United</description>
+            <link>http://www.htfc-world.com/reports/Leeds5/leeds011212ios.html</link>
+            <guid isPermaLink="false">B761BAD2-74C8-48A9-9B2C-13CC3E3C7990</guid>
+            <pubDate>Tue, 11 Dec 2012 17:44:02 +0000</pubDate>
+        </item>
+        <item>
+            <title>Huddersfield Town vs Brighton &amp; Hove Albion Cartoon Report</title>
+            <description>Cartoon match report of Huddersfield&apos;s 2-1 defeat to Brighton &amp; Hove Albion</description>
+            <link>http://www.htfc-world.com/reports/Brighton4/brighton171112ios.html</link>
+            <guid isPermaLink="false">98C36E25-C245-4297-9980-AC3B4FDEB11E</guid>
+            <pubDate>Thu, 22 Nov 2012 20:42:59 +0000</pubDate>
+        </item>
+        <item>
+            <title>Huddersfield Town vs Blackburn Rovers Cartoon Report</title>
+            <description>Cartoon match report of Huddersfield&apos;s 2-2 draw with Blackburn Rovers</description>
+            <link>http://www.htfc-world.com/reports/Blackburn3/blackburn061112ios.html</link>
+            <guid isPermaLink="false">3134461F-D48D-42D5-8CC0-018D0969F82D</guid>
+            <pubDate>Mon, 12 Nov 2012 21:27:00 +0000</pubDate>
+        </item>
+        <item>
+            <title>Huddersfield Town vs Wolverhampton Wanderers Cartoon Report</title>
+            <description>Cartoon match report of Huddersfield&apos;s 2-1 victory against Wolverhampton Wanderers</description>
+            <link>http://www.htfc-world.com/reports/Wolves3/wolves201012ios.html</link>
+            <guid isPermaLink="false">2CECDABA-E4B7-4D0A-8182-C0E17D3558BE</guid>
+            <pubDate>Thu, 25 Oct 2012 15:31:11 +0100</pubDate>
+        </item>
+        <item>
+            <title>Birmingham City vs Huddersfield Town Cartoon Gallery</title>
+            <description>Cartoon gallery of Huddersfield Town&apos;s 1-0 victory at Birmingham City</description>
+            <link>http://www.htfc-world.com/reports/Birmingham6/birmingham061012.htm</link>
+            <guid isPermaLink="false">43E44159-E87A-499F-A54B-4D9EDBA4B809</guid>
+            <pubDate>Thu, 11 Oct 2012 13:03:33 +0100</pubDate>
+        </item>
+        <item>
+            <title>Huddersfield Town vs Watford Cartoon Report</title>
+            <description>Cartoon match report of Huddersfield&apos;s 2-3 defeat to Watford</description>
+            <link>http://www.htfc-world.com/reports/Watford2/watford290912ios6.html</link>
+            <guid isPermaLink="false">2C094C35-E501-435C-8F4B-42335AAC5891</guid>
+            <pubDate>Thu, 4 Oct 2012 15:35:18 +0100</pubDate>
+        </item>
+        <item>
+            <title>Ipswich Town vs Huddersfield Town Cartoon Report</title>
+            <description>Cartoon match report of Huddersfield&apos;s 2-2 draw with Ipswich Town</description>
+            <link>http://www.htfc-world.com/reports/Ipswich/ipswich010912ios.htm</link>
+            <guid isPermaLink="false">D9956F6B-9456-457D-9757-FAD184946388</guid>
+            <pubDate>Mon, 10 Sep 2012 15:04:00 +0100</pubDate>
+        </item>
+        <item>
+            <title>Huddersfield Town vs Burnley cartoon gallery</title>
+            <description>Cartoon gallery of the Huddersfield Town vs Burnley Championship match</description>
+            <link>http://www.htfc-world.com/reports/Burnley3/burnley250812.htm</link>
+            <guid isPermaLink="false">07A60822-1C13-4080-98CD-26587C77A5BC</guid>
+            <pubDate>Wed, 29 Aug 2012 15:49:18 +0100</pubDate>
+        </item>
+        <item>
+            <title>Cardiff City vs Huddersfield Town Cartoon Report</title>
+            <description>Cartoon match report of Huddersfield&apos;s 1-0 defeat at Cardiff City.</description>
+            <link>http://www.htfc-world.com/reports/Cardiff2/cardiff170812ios.htm</link>
+            <guid isPermaLink="false">D191BEB3-2B33-4303-8831-EEA4BA04ADDF</guid>
+            <pubDate>Wed, 22 Aug 2012 21:09:49 +0100</pubDate>
+        </item>
+        <item>
+            <title>Huddersfield Town vs Barcelona B pre-season cartoon gallery</title>
+            <description>Cartoon gallery of the Huddersfield Town vs Barcelona B preseason friendly match.</description>
+            <link>http://www.htfc-world.com/reports/BarcelonaB/barcelonab080812.htm</link>
+            <guid isPermaLink="false">D554B030-8F34-4516-BF4C-D1C1258B9C64</guid>
+            <pubDate>Mon, 13 Aug 2012 14:05:16 +0100</pubDate>
+        </item>
+        <item>
+            <title>Hibernian vs Huddersfield Town pre-season cartoon report</title>
+            <description>Cartoon report on the Hibs vs Huddersfield Town preseason friendly.</description>
+            <link>http://www.htfc-world.com/reports/Hibernian/hibernian280712ios.html</link>
+            <guid isPermaLink="false">B7F89F9E-47AC-4B34-98D4-E37ADDC68828</guid>
+            <pubDate>Thu, 2 Aug 2012 09:32:55 +0100</pubDate>
+        </item>
+        <item>
+            <title>Sheffield United Play Off Final Report</title>
+            <description>Report on the 8-7 penalties victory against Sheffield United in the play-off final at Wembley is now online.</description>
+            <link>http://www.htfc-world.com/reports/SheffUtd3/sheffieldunited260512.htm</link>
+            <guid isPermaLink="false">8C3793A5-AB91-4F0F-A6B6-78FB995595B8</guid>
+            <pubDate>Thu, 14 Jun 2012 22:48:29 +0100</pubDate>
+        </item>
+        <item>
+            <title>MK Dons report part 2</title>
+            <description>Report on the 1-2 defeat against MK Dons in the play-off semi final 2nd leg is now online.</description>
+            <link>http://www.htfc-world.com/reports/MKDons2/mkdonsl2ndleg1112.htm</link>
+            <guid isPermaLink="false">CA0FB60B-359A-40C9-9BD5-33162AF6555B</guid>
+            <pubDate>Fri, 25 May 2012 15:45:16 +0100</pubDate>
+        </item>
+        <item>
+            <title>MK Dons report part 1</title>
+            <description>Report on the 2-0 win against MK Dons in the play-off semi final 1st leg is now online.</description>
+            <link>http://www.htfc-world.com/reports/MKDons/mkdonsplayoff1112.htm</link>
+            <guid isPermaLink="false">60490299-DA4F-4B6C-8F14-953F4D88BD8C</guid>
+            <pubDate>Tue, 22 May 2012 10:08:40 +0100</pubDate>
+        </item>
+        <item>
+            <title>Exeter City report</title>
+            <description>Report on the 2-0 win against Exeter City is now online.</description>
+            <link>http://www.htfc-world.com/reports/Exeter/exeter250212.htm</link>
+            <guid isPermaLink="false">3B17D413-B5E1-4FE9-BF2B-3B64FBB08363</guid>
+            <pubDate>Thu, 1 Mar 2012 09:26:01 +0000</pubDate>
+        </item>
+        <item>
+            <title>Notts County Report</title>
+            <description>Report on the 2-1 win against Notts County is now online.</description>
+            <link>http://www.htfc-world.com/reports/NottsCounty3/nottscounty191111.htm</link>
+            <guid isPermaLink="false">BCB0848A-F044-4190-AFCF-1A75DBCCF49F</guid>
+            <pubDate>Tue, 29 Nov 2011 12:30:40 +0000</pubDate>
+        </item>
+        <item>
+            <title>Walsall Report</title>
+            <description>Report on the 1-1 draw against Walsall is now online.</description>
+            <link>http://www.htfc-world.com/reports/Walsall2/walsall051111.htm</link>
+            <guid isPermaLink="false">B37B45BA-B8CE-4FC0-815B-F77AD887590A</guid>
+            <pubDate>Thu, 17 Nov 2011 10:06:51 +0000</pubDate>
+        </item>
+        <item>
+            <title>Preston North End Report</title>
+            <description>Report on the 3-1 win against Preston North End is now online.</description>
+            <link>http://www.htfc-world.com/reports/Preston/preston221011.htm</link>
+            <guid isPermaLink="false">DACE601C-D377-48EF-BA44-6E0E107ECA74</guid>
+            <pubDate>Mon, 31 Oct 2011 23:45:16 +0000</pubDate>
+        </item>
+        <item>
+            <title>Stevenage Report</title>
+            <description>Report on the 2-1 win against horrible, nasty, classless Stevenage is now online.</description>
+            <link>http://www.htfc-world.com/reports/Stevenage/stevenage081011.htm</link>
+            <guid isPermaLink="false">D4610E75-18B5-46F3-B5F9-27D10A2CB8BE</guid>
+            <pubDate>Mon, 17 Oct 2011 17:26:26 +0100</pubDate>
+        </item>
+        <item>
+            <title>Leyton Orient Report</title>
+            <description>Report on the 2-2 draw against Leyton Orient is now online.</description>
+            <link>http://www.htfc-world.com/reports/LeytonO4/leytonorient240911.htm</link>
+            <guid isPermaLink="false">276D20DC-129E-4E30-B21E-950432983379</guid>
+            <pubDate>Wed, 5 Oct 2011 22:49:04 +0100</pubDate>
+        </item>
+        <item>
+            <title>1966 World Cup Final Cartoon - England vs West Germany</title>
+            <description>A half-hour animated account of the 1966 World Cup Final between England and West Germany</description>
+            <link>http://www.htfc-world.com/</link>
+            <guid isPermaLink="false">066B0118-DCE7-4575-8420-05404188F6A6</guid>
+            <pubDate>Fri, 19 Aug 2011 14:30:24 +0100</pubDate>
+        </item>
+        <item>
+            <title>Steve Black&apos;s Xmas Karaoke</title>
+            <description>A farewell video for Huddersfield coach Steve Black. His high fives and hugs will be missed.</description>
+            <link>http://www.htfc-world.com/</link>
+            <guid isPermaLink="false">84F47E12-15AE-46FA-ACE7-48EBEBF0ED6A</guid>
+            <pubDate>Mon, 13 Dec 2010 15:13:51 +0000</pubDate>
+        </item>
+        <item>
+            <title>Southampton Report Mobile Device Version</title>
+            <description>Report on the 2-0 victory against Southampton is now online.</description>
+            <link>http://www.htfc-world.com/reports/Southampton2/southampton161010mobile.html</link>
+            <guid isPermaLink="false">0CFACA7A-401A-40A5-90A6-B1CEA6836289</guid>
+            <pubDate>Mon, 1 Nov 2010 19:27:38 +0000</pubDate>
+        </item>
+        <item>
+            <title>Southampton Report</title>
+            <description>Report on the 2-0 victory against Southampton is now online.</description>
+            <link>http://www.htfc-world.com/reports/Southampton2/southampton161010.html</link>
+            <guid isPermaLink="false">F6DCAA9E-7133-4EC2-9B48-302AF26CE90B</guid>
+            <pubDate>Mon, 1 Nov 2010 19:26:53 +0000</pubDate>
+        </item>
+        <item>
+            <title>Southampton Match Report Trailer</title>
+            <description>Trailer for the upcoming cartoon match report on the game between Huddersfield Town and Southampton</description>
+            <link>http://www.htfc-world.com/</link>
+            <guid isPermaLink="false">34312D99-07B6-4739-BF23-28E27A8E2A01</guid>
+            <pubDate>Thu, 21 Oct 2010 07:39:48 +0100</pubDate>
+        </item>
+        <item>
+            <title>Notts County Report Mobile Phone Version.</title>
+            <description>Report on the opening day 3-0 victory at Notts County is now online. This version may work on mobiles but no guarantees!</description>
+            <link>http://www.htfc-world.com/reports/NottsCounty2/nottscounty070810mobile.html</link>
+            <guid isPermaLink="false">0B9DFBDB-445A-4FE5-B020-001B15DD9E10</guid>
+            <pubDate>Mon, 23 Aug 2010 19:49:39 +0100</pubDate>
+        </item>
+        <item>
+            <title>Notts County Report</title>
+            <description>Report on the opening day 3-0 victory at Notts County is now online.</description>
+            <link>http://www.htfc-world.com/reports/NottsCounty2/nottscounty070810.htm</link>
+            <guid isPermaLink="false">74C9FD19-4771-43D5-B9CB-E89C57CF8EFA</guid>
+            <pubDate>Mon, 23 Aug 2010 19:48:59 +0100</pubDate>
+        </item>
+        <item>
+            <title>Notts County Report Preview</title>
+            <description>Preview of the upcoming Notts County report in video format.</description>
+            <link>http://www.htfc-world.com/</link>
+            <guid isPermaLink="false">013279D8-3F13-4528-AE91-E30802342670</guid>
+            <pubDate>Tue, 17 Aug 2010 21:05:29 +0100</pubDate>
+        </item>
+        <item>
+            <title>2010/11 Season</title>
+            <description>Not an update to the site as such but just a note that I am still working on the new software which I plan on using to make the reports. There&apos;s a squad picture on the front page which shows the new characters which are all constructed as &apos;puppets&apos; so they&apos;re ready for animation once I&apos;ve figured out how best to produce and host the video footage.</description>
+            <link>http://www.htfc-world.com/</link>
+            <guid isPermaLink="false">05898219-C829-4FD5-8F75-0E5C521B07F6</guid>
+            <pubDate>Mon, 2 Aug 2010 16:38:11 +0100</pubDate>
+        </item>
+        <item>
+            <title>L**ds Scum Report</title>
+            <description>Match report of the 2-2 home draw against L**ds Scum on February 27th, 2010, is now online.</description>
+            <link>http://www.htfc-world.com/reports/Leeds4/leedsscum270210.htm</link>
+            <guid isPermaLink="false">2C39544C-8B26-4AF1-ABC5-142C46CDB071</guid>
+            <pubDate>Wed, 17 Mar 2010 09:58:46 +0000</pubDate>
+        </item>
+        <item>
+            <title>West Bromwich Albion Report</title>
+            <description>Match report of the 2-0 home defeat against West Bromwich Albion on January 2nd, 2010, is now online.</description>
+            <link>http://www.htfc-world.com/reports/Wba4/westbrom020110.htm</link>
+            <guid isPermaLink="false">2FC23FA6-8752-447F-BC34-DD4F8A354C3C</guid>
+            <pubDate>Thu, 21 Jan 2010 18:03:21 +0000</pubDate>
+        </item>
+        <item>
+            <title>Hartlepool United Report</title>
+            <description>Match report of the 2-1 home win against Hartlepool United on November 21st, 2009, is now online.</description>
+            <link>http://www.htfc-world.com/reports/Hartlepool/hartlepool211109.htm</link>
+            <guid isPermaLink="false">145FB06E-9A83-4A85-9DAA-2A38B5D01102</guid>
+            <pubDate>Tue, 1 Dec 2009 01:00:36 +0000</pubDate>
+        </item>
+        <item>
+            <title>Oldham Athletic Report</title>
+            <description>Match report of the 1-0 away win against Oldham Athletic on November 1st, 2009, is now online.</description>
+            <link>http://www.htfc-world.com/reports/Oldham2/oldham011109.htm</link>
+            <guid isPermaLink="false">562575EC-2FD7-4294-BC9E-96942AAB9B69</guid>
+            <pubDate>Fri, 13 Nov 2009 12:00:45 +0000</pubDate>
+        </item>
+        <item>
+            <title>Chesterfield Report</title>
+            <description>Match report of the 3-3 (2-4 pens) away defeat against Chesterfield on October 6th, 2009, is now online.</description>
+            <link>http://www.htfc-world.com/reports/Chesterfield3/chesterfield061009.htm</link>
+            <guid isPermaLink="false">C218D48E-E7EA-4928-8AB9-A742A4DDD885</guid>
+            <pubDate>Thu, 22 Oct 2009 15:40:10 +0100</pubDate>
+        </item>
+        <item>
+            <title>Southampton Report</title>
+            <description>Match report of the 3-1 home win against Southampton on August 15th, 2009, is now online.</description>
+            <link>http://www.htfc-world.com/reports/Southampton/southampton150809.htm</link>
+            <guid isPermaLink="false">1DFA2CF9-0170-43B3-B1E7-CB3456B9B7DE</guid>
+            <pubDate>Fri, 28 Aug 2009 12:56:21 +0100</pubDate>
+        </item>
+        <item>
+            <title>Newcastle United Report</title>
+            <description>Match report of the 1-0 friendly home defeat against Newcastle United on July 21st, 2009, is now online.</description>
+            <link>http://www.htfc-world.com/reports/Newcastle/newcastle210709.htm</link>
+            <guid isPermaLink="false">C674F136-B79C-4548-9F18-5359C9368D7F</guid>
+            <pubDate>Mon, 3 Aug 2009 14:19:49 +0100</pubDate>
+        </item>
+        <item>
+            <title>Brighton &amp; Hove Albion Report</title>
+            <description>Match report of the 2-2 home draw against Brighton &amp; Hove Albion on April 25th, 2009, is now online.</description>
+            <link>http://www.htfc-world.com/reports/Brighton3/brighton250309.htm</link>
+            <guid isPermaLink="false">ECA8FBAA-414D-4848-8717-B8DF255FDE84</guid>
+            <pubDate>Wed, 13 May 2009 18:03:19 +0100</pubDate>
+        </item>
+        <item>
+            <title>L**ds Scum Report</title>
+            <description>Match report of the 1-0 home win against L**ds on February 14th, 2009, is now online.</description>
+            <link>http://www.htfc-world.com/reports/Leeds3/leeds140209.htm</link>
+            <guid isPermaLink="false">736964F9-CAF2-46B7-837E-6010820A799A</guid>
+            <pubDate>Wed, 25 Feb 2009 20:48:34 +0000</pubDate>
+        </item>
+        <item>
+            <title>Carlisle United Report</title>
+            <description>Match report of the 3-0 away defeat at Carlisle on December 26th, 2008, is now online.</description>
+            <link>http://www.htfc-world.com/reports/Carlisle2/carlisle261208.htm</link>
+            <guid isPermaLink="false">DB612451-A1E3-40E2-AB0F-CBB62ED5E90C</guid>
+            <pubDate>Mon, 5 Jan 2009 23:18:30 +0000</pubDate>
+        </item>
+        <item>
+            <title>Brighton &amp; Hove Albion Report</title>
+            <description>Match report of the 1-0 away win at Brighton on November 22nd, 2008, is now online.</description>
+            <link>http://www.htfc-world.com/reports/Brighton2/brighton221108.htm</link>
+            <guid isPermaLink="false">A41A602B-CD48-40DB-A207-BF80B41D49F9</guid>
+            <pubDate>Tue, 2 Dec 2008 19:25:32 +0000</pubDate>
+        </item>
+        <item>
+            <title>Stan&apos;s Xmas Lunch</title>
+            <description>A short cartoon about Stan Ternent&apos;s Xmas lunch. Obviously.</description>
+            <link>http://www.htfc-world.com/Cartoons/general/stanatxmas/stansxmaslunch.htm</link>
+            <guid isPermaLink="false">4C311C02-24BE-45C5-9D94-6EA91800EC31</guid>
+            <pubDate>Sun, 26 Oct 2008 17:20:56 +0000</pubDate>
+        </item>
+        <item>
+            <title>Leicester Report</title>
+            <description>Match report of the 3-2 home defeat to Leicester City on October 4th, 2008, is now online.</description>
+            <link>http://www.htfc-world.com/reports/Leicester/leicester041008.htm</link>
+            <guid isPermaLink="false">F2E9E634-2F93-4094-A4DB-61C67BD8CB11</guid>
+            <pubDate>Wed, 15 Oct 2008 23:41:49 +0100</pubDate>
+        </item>
+        <item>
+            <title>Cheltenham Report</title>
+            <description>Match report of the 2-1 win over Cheltenham Town on September 6th, 2008, is now online.</description>
+            <link>http://www.htfc-world.com/reports/Cheltenham3/cheltenham060908.htm</link>
+            <guid isPermaLink="false">EB4FA0CC-6712-4A81-8C1F-48927F6AF9B3</guid>
+            <pubDate>Fri, 12 Sep 2008 12:00:00 +0100</pubDate>
+        </item>
+        <item>
+            <title>Bottom of the League!</title>
+            <description>Hopefully one new report this month to cover Stan&apos;s team gelling.</description>
+            <link>http://www.htfc-world.com/</link>
+            <guid isPermaLink="false">F8E7702C-92AB-4F0E-9A76-6455E93AF48B</guid>
+            <pubDate>Mon, 1 Sep 2008 08:00:00 +0100</pubDate>
+        </item>
+        <item>
+            <title>Alternative Careers</title>
+            <description>A couple of the Alternative Career articles as featured in Blue &apos;n&apos; White fanzine.</description>
+            <link>http://www.htfc-world.com/toons2.htm#ac</link>
+            <guid isPermaLink="false">5CBD544E-DB26-446C-917B-D15651BA6D17</guid>
+            <pubDate>Thu, 21 Aug 2008 08:00:00 +0100</pubDate>
+        </item>
+        <item>
+            <title>Cartoon Match Action Articles</title>
+            <description>An explanation of the &apos;Cartoon Match Action&apos; articles submitted to the HTFC programme. Plus the 3 articles themselves.</description>
+            <link>http://www.htfc-world.com/toons2.htm#cma</link>
+            <guid isPermaLink="false">544909FB-D100-46E8-BF33-ED67F51B4217</guid>
+            <pubDate>Wed, 20 Aug 2008 08:00:00 +0100</pubDate>
+        </item>
+        <item>
+            <title>Bradford Report</title>
+            <description>Match report of the 4-0 thumping of Bradford City on August 12th, 2008, is now online.</description>
+            <link>http://www.htfc-world.com/reports/Bradford6/bradfordcity120808.htm</link>
+            <guid isPermaLink="false">F7F7994A-78C1-4E9D-8D1B-39616AEC0C5B</guid>
+            <pubDate>Mon, 18 Aug 2008 12:00:00 +0100</pubDate>
+        </item>
+        <item>
+            <title>Bradford Report (claret &amp; amber free version)</title>
+            <description>Match report of the 4-0 thumping of Bradford City on August 12th, 2008, is now online.&lt;br /&gt;
+(Note: this is a special &apos;claret &amp; amber free&apos; version)</description>
+            <link>http://www.htfc-world.com/reports/Bradford6bw/bradfordcity120808bw.htm</link>
+            <guid isPermaLink="false">5D46FB80-C657-41EE-AD77-A473C8587C08</guid>
+            <pubDate>Mon, 18 Aug 2008 12:00:00 +0100</pubDate>
+        </item>
+        <item>
+            <title>Bradford Report in Progress</title>
+            <description>Match report of the 4-0 thumping of Bradford City on August 12th, 2008, is now in progress.</description>
+            <link>http://www.htfc-world.com/archive91.html</link>
+            <guid isPermaLink="false">D39217A6-0E25-4E88-8AE1-7B86E894A681</guid>
+            <pubDate>Tue, 12 Aug 2008 23:00:00 +0100</pubDate>
+        </item>
+        <item>
+            <title>Arsenal Report</title>
+            <description>Match report of the 2-1 friendly defeat against Arsenal on August 6th, 2008, is now online.</description>
+            <link>http://www.htfc-world.com/reports/Arsenal/arsenal060808.htm</link>
+            <guid isPermaLink="false">36DEB1DB-CA15-43C8-9531-923508DBC394</guid>
+            <pubDate>Sun, 10 Aug 2008 16:00:17 +0100</pubDate>
+        </item>
+        <item>
+            <title>Arsenal Report in Progress</title>
+            <description>Match report of the 2-1 friendly defeat against Arsenal on August 6th, 2008, is now in progress.</description>
+            <link>http://www.htfc-world.com/archive91.html</link>
+            <guid isPermaLink="false">34D2971F-BBDA-4737-BB7E-F018F86267E4</guid>
+            <pubDate>Thu, 7 Aug 2008 12:00:00 +0100</pubDate>
+        </item>
+        <item>
+            <title>2008/9 Season Preview</title>
+            <description>Preview of upcoming cartoons and reports for the 2008/9 season.</description>
+            <link>http://www.htfc-world.com/archive90.html</link>
+            <guid isPermaLink="false">1F579589-FA04-432D-B320-178F1C6DC27C</guid>
+            <pubDate>Tue, 22 Jul 2008 12:00:00 +0100</pubDate>
+        </item>
+        <item>
+            <title>Spoof TV Ad</title>
+            <description>A flash animated spoof of Town&apos;s TV advertisement for the £100 season tickets which ran on Yorkshire Television over the summer.</description>
+            <link>http://www.htfc-world.com/archive89.html</link>
+            <guid isPermaLink="false">5B8475A4-A305-4BEF-82E0-240697968293</guid>
+            <pubDate>Sun, 1 Jun 2008 12:00:00 +0100</pubDate>
+        </item>
+        <item>
+            <title>Leyton Orient Report</title>
+            <description>Match report of the 1-0 away victory against Leyton Orient on March 8th, 2008.</description>
+            <link>http://www.htfc-world.com/reports/LeytonO3/leytonorient080308.htm</link>
+            <guid isPermaLink="false">5BB41F71-6281-4570-A086-1CA5478A025E</guid>
+            <pubDate>Tue, 18 Mar 2008 12:00:00 +0100</pubDate>
+        </item>
+        <item>
+            <title>Chelsea Report</title>
+            <description>Match report of the 3-1 FA Cup away defeat against Chelsea on February 16th, 2008.</description>
+            <link>http://www.htfc-world.com/reports/Chelsea/chelsea160208.htm</link>
+            <guid isPermaLink="false">98E8372A-8F9A-40A5-8925-8AAAE48E9B04</guid>
+            <pubDate>Tue, 26 Feb 2008 12:00:00 +0100</pubDate>
+        </item>
+        <item>
+            <title>Millwall Report</title>
+            <description>Match report of the 1-0 home victory against Millwall on February 19th, 2008.</description>
+            <link>http://www.htfc-world.com/reports/Millwall2/millwall190208.htm</link>
+            <guid isPermaLink="false">85F35293-1A8A-46A5-BC3C-93004121BF77</guid>
+            <pubDate>Thu, 21 Feb 2008 12:00:00 +0100</pubDate>
+        </item>
+    </channel>
+</rss>
