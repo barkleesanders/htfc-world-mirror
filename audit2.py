@@ -34,7 +34,9 @@ UA = "curl/8.0"  # plain UA: origin bot-checks browser-like UAs
 
 
 def fetch(url, method="GET", headers=None):
-    cmd = ["curl", "-s", "-A", UA, "--max-time", "60", "-o", "-", "-w", "\n%{http_code}"]
+    # -L: Cloudflare Pages 308-redirects *.html URLs to their clean
+    # (extensionless) URL serving the same file; follow to the content.
+    cmd = ["curl", "-sL", "-A", UA, "--max-time", "60", "-o", "-", "-w", "\n%{http_code}"]
     if method == "HEAD":
         cmd[2:2] = []
         cmd = ["curl", "-s", "-A", UA, "--max-time", "30", "-I", url]
