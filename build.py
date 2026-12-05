@@ -12,6 +12,12 @@ Architecture (Phase 2, 2026-12-04):
 - The snippet is wrapped in RUFFLE-INJECT markers so the audit
   (audit2.py) can strip exactly those bytes from a served page and prove
   the remainder is byte-identical to the original in `site/`.
+- `extras/` holds OUR additions (never part of the original site): the
+  mirror-notes page source. It is copied into `dist/` before injection,
+  so the notes page receives the Ruffle loader like every other page
+  (consistent treatment; harmless - it embeds no SWF). `failures.txt`
+  (the documented origin-404 list) is also copied into `dist/` so the
+  notes page can link it on-site.
 
 Ruffle is pinned: see ruffle/package.json (version recorded in README).
 Source: https://github.com/ruffle-rs/ruffle/releases (web-selfhosted zip).
@@ -72,6 +78,14 @@ def main() -> int:
     # Ruffle assets (self-hosted, pinned)
     ruffle_dst = os.path.join(DIST, "_ruffle")
     shutil.copytree(RUFFLE_SRC, ruffle_dst)
+
+    # Our additions (extras/ is NOT mirrored content): the mirror-notes
+    # page, plus the failures list it links to. Copied before injection
+    # below so the notes page gets the Ruffle loader like any other page.
+    shutil.copy2(os.path.join(ROOT, "extras", "mirror-notes.html"),
+                 os.path.join(DIST, "mirror-notes.html"))
+    shutil.copy2(os.path.join(ROOT, "failures.txt"),
+                 os.path.join(DIST, "failures.txt"))
 
     injected = 0
     html_files = 0

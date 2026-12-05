@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About this mirror — HTFC World preservation mirror</title>
+<style>
+  body { font-family: Georgia, "Times New Roman", serif; background: #f4f6f9; color: #1a1a2e; margin: 0; padding: 0; line-height: 1.55; }
+  .wrap { max-width: 44em; margin: 0 auto; padding: 1.2em 1em 3em; }
+  h1 { font-size: 1.6em; line-height: 1.25; color: #00539f; margin-bottom: 0.2em; }
+  h2 { font-size: 1.15em; color: #00539f; margin-top: 1.6em; border-bottom: 2px solid #00539f; padding-bottom: 0.15em; }
+  .banner { background: #00539f; color: #fff; padding: 0.6em 0.9em; border-radius: 4px; font-family: Verdana, Arial, sans-serif; font-size: 0.85em; }
+  .banner strong { letter-spacing: 0.03em; }
+  a { color: #00539f; }
+  ul { padding-left: 1.3em; }
+  li { margin-bottom: 0.45em; }
+  .small { font-size: 0.85em; color: #444; }
+  pre { background: #eef1f5; border: 1px solid #c6cfda; border-radius: 4px; padding: 0.8em; font-size: 0.78em; line-height: 1.45; white-space: pre-wrap; word-wrap: break-word; overflow-x: auto; }
+  footer { margin-top: 2.5em; border-top: 1px solid #bbb; padding-top: 0.8em; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<p class="banner"><strong>PLEASE NOTE:</strong> this page is <em>not</em> part of the original HTFC World. It was written by the mirror maintainers in December 2026 — everything else on this site is an untouched copy of the original.</p>
+
+<h1>About this mirror</h1>
+
+<h2>What you're looking at</h2>
+<p>This is an <strong>unofficial, fan-made preservation mirror</strong> of
+<a href="https://www.htfc-world.com/">HTFC World</a> (htfc-world.com) — the much-loved home of
+cartoon match reports of Huddersfield Town AFC.</p>
+
+<p>HTFC World was online for 27 years. On 3 December 2026 its owner,
+<a href="https://x.com/htfcworld">@htfcworld</a>, announced that the site would be going offline
+within the next 10 days — it hadn't been updated for 7 years, and the hosting bills for a site
+just sitting there could no longer be justified. Rather than see 27 years of cartoon match
+reports disappear, the complete site was copied and re-hosted here, unchanged.</p>
+
+<p>All content on this mirror remains the copyright of its original creators. This is a
+preservation project only. If you are the rights holder and would like anything changed or
+removed, please <a href="https://github.com/barkleesanders/htfc-world-mirror/issues">open an
+issue on the project's GitHub repo</a> and it will be dealt with.</p>
+
+<h2>What's preserved</h2>
+<ul>
+  <li><strong>13,708 files</strong>, copied at their original paths, so old links to match reports still work</li>
+  <li><strong>1,044 pages</strong> of reports, cartoons and fanzine history</li>
+  <li><strong>919 Flash cartoons</strong></li>
+  <li><strong>225 match report directories</strong> under <code>/reports/</code></li>
+</ul>
+
+<h2>The Flash cartoons</h2>
+<p>The original pages are byte-for-byte copies — nothing has been edited. The one and only
+change made to pages as they are served is a small loader for
+<a href="https://ruffle.rs">Ruffle</a>, the open-source Flash Player emulator, which is hosted
+on this mirror itself (a pinned build, no third-party CDN). That's what makes the 919 Flash
+cartoons play again in modern browsers, which dropped Flash support years ago. The cartoon
+files themselves are the originals, untouched.</p>
+
+<h2>Known gaps — please read</h2>
+<p>A mirror can only preserve what was still there to copy. The following were already
+missing or unreachable on the original site when it was copied in December 2026:</p>
+<ul>
+  <li><strong>505 addresses returned "404 not found" on the original site</strong> — mostly the
+  cartoon title images at the top of each match report, which the original pages link to but
+  which had already been lost. Those pictures will show as broken images here, exactly as they
+  did on the original in its final years. The full list is here:
+  <a href="failures.txt">failures.txt</a>.</li>
+  <li><strong>The old phpBB2 forum could not be mirrored.</strong> It was database-driven
+  software rather than plain pages, and the original site refused access to it (error 403), so
+  the forum threads are not part of this mirror.</li>
+  <li><strong>Links hidden inside the Flash cartoons themselves weren't followed</strong> —
+  the cartoons are all here, but any links only reachable from inside a cartoon's own menus
+  may lead nowhere.</li>
+  <li><strong>Some links pointing off this site are dead.</strong> Pages here link out to
+  other websites exactly as the originals did; over 27 years many of those sites have closed
+  or moved. That's ordinary link rot, and a mirror can't fix other people's websites.</li>
+  <li><strong>The two WMV videos are preserved</strong>, but modern browsers can't play WMV
+  files inline — you may need to download them and play them in a media player instead.</li>
+</ul>
+
+<h2>The project</h2>
+<p>The mirror is open source: the crawler, the build scripts, the audits that verify this
+mirror is byte-for-byte faithful, and the full list of known gaps all live in the
+<a href="https://github.com/barkleesanders/htfc-world-mirror">GitHub repository</a>.
+Hosting is a static site on Cloudflare Pages, which costs nothing to run — so, unlike the
+original, this copy shouldn't ever need to come down for the sake of a hosting bill.</p>
+
+<h2>For the owner — keep htfc-world.com itself alive for basically nothing</h2>
+<p>This section is for Danny, who made all of this. First: thank you. Twenty-seven years of
+cartoon match reports is a body of work any Town fan would be proud of, and this mirror only
+exists because people didn't want to see it vanish.</p>
+
+<p>If part of the reason for switching the site off is the cost of keeping it online, it's
+worth knowing that <strong>this mirror costs nothing to run</strong>. It sits on Cloudflare
+Pages' free plan: according to Cloudflare's own documentation, requests for static files like
+these are free and unlimited, and there are no servers to rent and no hosting bill to pay —
+<strong>$0 a month</strong>. The only recurring cost of keeping htfc-world.com itself alive
+the same way would be the domain name renewal you already pay — whatever your current
+registrar charges. (If you moved the domain to Cloudflare's own registrar, renewals are
+priced at cost, with no markup.) Right now you're paying for conventional web hosting for a
+site that is plain static files and hasn't changed in seven years — that hosting is the bit
+you no longer need to pay for.</p>
+
+<p>If you'd like to do it yourself, you don't need to be technical, and you don't need to do
+it by hand. Any AI assistant (Claude, ChatGPT and the like) can be handed the whole job.
+Copy the text below and paste it into one, and it should do the rest — asking you before
+anything that costs money or changes the live site:</p>
+
+<pre>I own a static website, htfc-world.com, that I want to move to free hosting so it stays online at $0/month. Please do the whole migration for me, and explain each step as you go.
+
+About the site: it is a read-only, frames-based static site of roughly 13,700 files — plain HTML pages, images and Flash (.swf) cartoons. Nothing on it is dynamic and nothing needs a database or a server. Do NOT redesign anything, do NOT rename or reorganise any files, and do NOT change any content.
+
+Steps:
+1. Download the complete site from https://www.htfc-world.com/, preserving every file at its exact original path. Warning: the site shows a "Verifying Your Connection" bot-check page to browser-like user agents, so fetch it with a plain curl user agent, which the site serves normally. Follow the frameset (index page, sidebar and main frames) and all internal links until you have the whole site, and keep a list of anything that returns 404.
+2. Create a free Cloudflare account (if I don't have one) and a Cloudflare Pages project, and upload the downloaded files completely unchanged.
+3. Connect my custom domain, htfc-world.com, to the Pages project: move the DNS to Cloudflare as instructed, and confirm the site is served over HTTPS (Cloudflare issues the certificate automatically and free).
+4. Verify on the live domain that the frameset homepage works and that a sample of deep links to match reports work at their original addresses.
+5. Optional, if straightforward: the cartoons are Flash files, which modern browsers can't play. The open-source Ruffle emulator (ruffle.rs) can be self-hosted alongside the site and loaded by the pages so the cartoons play again. Only do this in a way that leaves the original files untouched, and show me what you changed.
+6. Report the total cost at the end. It should be $0 for hosting, plus my existing domain name renewal and nothing else.
+
+Ask me before any step that costs money, before buying or transferring anything (including the domain), and before making any change to the currently live site.</pre>
+
+<p>And the shortcut, if you'd rather: you're very welcome to point the htfc-world.com domain
+at this mirror instead, or simply take the mirror's files and code from the
+<a href="https://github.com/barkleesanders/htfc-world-mirror">GitHub repository</a> and use
+them however you like — no strings attached, no credit needed. It's your work; we're just
+fans who didn't want it to disappear.</p>
+
+<footer>
+<p class="small">Mirror notes page — added 4 December 2026 by the mirror maintainers.
+HTFC World itself was created and run by its original author; find him at
+<a href="https://www.htfc-world.com/">htfc-world.com</a> (while it lasts) and
+<a href="https://x.com/htfcworld">@htfcworld on X</a>. Up the Town.</p>
+</footer>
+
+</div>
+</body>
+</html>

@@ -7,6 +7,7 @@ An unofficial, fan-made **preservation mirror** of [htfc-world.com](https://www.
 HTFC World was online for 27 years. On 3 December 2026 its owner announced the site would go offline within 10 days (it had not been updated in 7 years). To keep 27 years of Huddersfield Town cartoon match reports, cartoons and fanzine history publicly accessible, the complete static site was mirrored on 3–4 December 2026 and re-hosted here, unchanged.
 
 - **Live mirror:** https://htfc-world-mirror.pages.dev/
+- **About the mirror (on the site itself):** https://htfc-world-mirror.pages.dev/mirror-notes — a standalone page we added (the only page that is ours, not the original's) explaining the mirror and calling out the known gaps below
 - **Original site:** https://www.htfc-world.com/ (announced shutdown December 2026)
 - **Original author / owner:** HTFC World — [@htfcworld on X](https://x.com/htfcworld)
 
@@ -24,7 +25,7 @@ Known gaps (dead on the original too, verified live at crawl time):
 - The old phpBB2 forum (`/phpBB2/`) returns 403 and is dynamic; it could not be statically mirrored
 - Links embedded inside Flash (SWF) files were not followed
 
-Full list: [failures.txt](failures.txt)
+Full list: [failures.txt](failures.txt) — also served on the site itself at https://htfc-world-mirror.pages.dev/failures.txt and linked from the [mirror-notes page](extras/mirror-notes.html) (source in `extras/`, copied into the deploy output by `build.py`; `site/` itself is never touched).
 
 ## How it was made
 
